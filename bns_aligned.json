@@ -2867,13 +2867,13 @@
     "eng_sub_count": 0,
     "aligned_subs": 0
   },
-  "97": {
+   "97": {
     "section_number": 97,
-    "hindi": "NOT FOUND",
+    "hindi": "धारा -97. दस वर्ष से कम आयु के शिशु के शरीर पर से चोरी करने के आशय से उसका व्यपहरण या अपहरण - जो कोई, दस वर्ष से कम आयु के किसी शिशु का इस आशय से व्यपहरण या अपहरण करता है कि ऐसे शिशु के शरीर पर से कोई चल संपत्ति बेईमानी से ले ले, वह दोनों में से किसी भांति के कारावास से, जिसकी अवधि सात वर्ष तक की हो सकेगी, दण्डित किया जाएगा और जुर्माने के लिए भी दायी होगा ।",
     "english": "Section 97. Kidnapping or abducting child under ten years of age\nwith intent to steal from its person.- Whoever kidnaps or abducts\nany child under the age of ten years with the intention of taking\ndishonestly any movable property from the person of such child, shall\nbe punished with imprisonment of either description for a term which\nmay extend to seven years, and shall also be liable to fine.",
-    "hindi_words": 0,
+    "hindi_words": 84,
     "english_words": 69,
-    "aligned": false,
+    "aligned": true,
     "subsections": {},
     "hindi_sub_count": 0,
     "eng_sub_count": 0,
@@ -4838,15 +4838,37 @@
   },
   "171": {
     "section_number": 171,
-    "hindi": "NOT FOUND",
+    "hindi": "धारा - 171 . निर्वाचनों में असम्यक् असर डालना -\n(1) जो कोई, किसी निर्वाचन अधिकार के निर्बाध प्रयोग में स्वेच्छया हस्तक्षेप करता है या हस्तक्षेप करने का प्रयत्न करता है, वह किसी निर्वाचन में असम्यक् असर डालने का अपराध करता है।\n(2) उपधारा (1) के उपबंधों की व्यापकता पर प्रतिकूल प्रभाव डाले बिना, जो कोई-\n(क) किसी अभ्यर्थी या मतदाता को, या किसी ऐसे व्यक्ति को, जिससे अभ्यर्थी या मतदाता हितबद्ध है, किसी प्रकार की क्षति करने की धमकी देता है; या\n(ख) किसी अभ्यर्थी या मतदाता को यह विश्वास करने के लिए उत्प्रेरित करता है या उत्प्रेरित करने का प्रयत्न करता है कि वह या कोई ऐसा व्यक्ति, जिससे वह हितबद्ध है, दैवी अप्रसाद या आध्यात्मिक परिनिन्दा का भाजन हो जाएगा या बना दिया जाएगा,\nयह समझा जाएगा कि वह उपधारा (1) के अर्थ के अंतर्गत ऐसे अभ्यर्थी या मतदाता के निर्वाचन अधिकार के निर्बाध प्रयोग में हस्तक्षेप करता है ।\n(3) लोक नीति की घोषणा या लोक कार्यवाही का वचन या किसी वैध अधिकार का प्रयोग मात्र, जो किसी निर्वाचन अधिकार में हस्तक्षेप करने के आशय के बिना है, इस धारा के अर्थ के अंतर्गत हस्तक्षेप करना नहीं समझा जाएगा ।",
     "english": "Section 171. Undue influence at elections.-\n(1) Whoever voluntarily interferes or attempts to interfere with the free\nexercise of any electoral right commits the offence of undue influence\nat an election.\n(2) Without prejudice to the generality of the provisions of sub-section\n(1), whoever—\n(a) threatens any candidate or voter, or any person in whom a\ncandidate or voter is interested, with injury of any kind; or\n(b) induces or attempts to induce a candidate or voter to believe that\nhe or any person in whom he is interested will become or will be\nrendered an object of Divine displeasure or of spiritual censure,\nshall be deemed to interfere with the free exercise of the electoral\nright of such candidate or voter, within the meaning of sub-section (1).\n(3) A declaration of public policy or a promise of public action or the\nmere exercise or a legal right without intent to interfere with an\nelectoral right, shall not be deemed to be interference within the\nmeaning of this section.\n119\nNO. 45 OF 2023 BHARATIYA NYAYA SANHITA, 2023 25th December, 2023",
-    "hindi_words": 0,
+    "hindi_words": 194,
     "english_words": 181,
-    "aligned": false,
-    "subsections": {},
-    "hindi_sub_count": 0,
-    "eng_sub_count": 5,
-    "aligned_subs": 0
+    "aligned": true,
+    "subsections": {
+      "(1)": {
+        "hindi_marker": "(1)",
+        "english_marker": "(1)",
+        "hindi": "जो कोई, किसी निर्वाचन अधिकार के निर्बाध प्रयोग में स्वेच्छया हस्तक्षेप करता है या हस्तक्षेप करने का प्रयत्न करता है, वह किसी निर्वाचन में असम्यक् असर डालने का अपराध करता है।",
+        "english": "Whoever voluntarily interferes or attempts to interfere with the free exercise of any electoral right commits the offence of undue influence at an election.",
+        "aligned": true
+      },
+      "(2)": {
+        "hindi_marker": "(2)",
+        "english_marker": "(2)",
+        "hindi": "उपधारा (1) के उपबंधों की व्यापकता पर प्रतिकूल प्रभाव डाले बिना, जो कोई-\n(क) किसी अभ्यर्थी या मतदाता को, या किसी ऐसे व्यक्ति को, जिससे अभ्यर्थी या मतदाता हितबद्ध है, किसी प्रकार की क्षति करने की धमकी देता है; या\n(ख) किसी अभ्यर्थी या मतदाता को यह विश्वास करने के लिए उत्प्रेरित करता है या उत्प्रेरित करने का प्रयत्न करता है कि वह या कोई ऐसा व्यक्ति, जिससे वह हितबद्ध है, दैवी अप्रसाद या आध्यात्मिक परिनिन्दा का भाजन हो जाएगा या बना दिया जाएगा,\nयह समझा जाएगा कि वह उपधारा (1) के अर्थ के अंतर्गत ऐसे अभ्यर्थी या मतदाता के निर्वाचन अधिकार के निर्बाध प्रयोग में हस्तक्षेप करता है ।",
+        "english": "Without prejudice to the generality of the provisions of sub-section (1), whoever—\n(a) threatens any candidate or voter, or any person in whom a candidate or voter is interested, with injury of any kind; or\n(b) induces or attempts to induce a candidate or voter to believe that he or any person in whom he is interested will become or will be rendered an object of Divine displeasure or of spiritual censure,\nshall be deemed to interfere with the free exercise of the electoral right of such candidate or voter within the meaning of sub-section (1).",
+        "aligned": true
+      },
+      "(3)": {
+        "hindi_marker": "(3)",
+        "english_marker": "(3)",
+        "hindi": "लोक नीति की घोषणा या लोक कार्यवाही का वचन या किसी वैध अधिकार का प्रयोग मात्र, जो किसी निर्वाचन अधिकार में हस्तक्षेप करने के आशय के बिना है, इस धारा के अर्थ के अंतर्गत हस्तक्षेप करना नहीं समझा जाएगा ।",
+        "english": "A declaration of public policy or a promise of public action or the mere exercise of a legal right without intent to interfere with an electoral right shall not be deemed to be interference within the meaning of this section.",
+        "aligned": true
+      }
+    },
+    "hindi_sub_count": 3,
+    "eng_sub_count": 3,
+    "aligned_subs": 3
   },
   "172": {
     "section_number": 172,

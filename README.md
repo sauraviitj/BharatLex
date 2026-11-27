@@ -113,14 +113,8 @@ BharatLex is a research dataset, not legal advice. Use the official Gazette for 
 
 ## Citation
 
-```bibtex
-@inproceedings{chowdhury2026bharatlex,
-  title     = {BharatLex: A Bilingual Hindi--English Retrieval Benchmark for the Bharatiya Sanhitas 2023},
-  author    = {Chowdhury, Saurav and Choudhury, Ankita and Gupta, Nibedita and Swami, Aroni Dipto},
-  booktitle = {Proceedings of ICON 2026},
-  year      = {2026}
-}
-```
+To be updated
+
 
 Update the entry with the page numbers and URL once the proceedings are published.
 

@@ -1,0 +1,594 @@
+{
+ "BM25": {
+  "T5": {
+   "all": {
+    "MRR@10": 70.5,
+    "R@1": 63.62,
+    "R@5": 79.27,
+    "R@10": 84.09,
+    "n": 2364
+   },
+   "by_act": {
+    "BNS": 51.64,
+    "BNSS": 82.2,
+    "IEA": 88.06
+   },
+   "by_question_type": {
+    "condition": 85.29,
+    "definition": 45.53,
+    "exception": 83.99,
+    "procedure": 74.12,
+    "punishment": 49.56,
+    "scope": 54.16
+   }
+  },
+  "T6": {
+   "all": {
+    "MRR@10": 1.27,
+    "R@1": 0.72,
+    "R@5": 2.09,
+    "R@10": 3.05,
+    "n": 1246
+   },
+   "by_act": {
+    "BNS": 0.22,
+    "BNSS": 3.5,
+    "IEA": 1.55
+   },
+   "by_question_type": {
+    "condition": 1.74,
+    "definition": 0.0,
+    "exception": 1.4,
+    "procedure": 4.57,
+    "punishment": 0.37,
+    "scope": 0.05
+   }
+  },
+  "T7": {
+   "all": {
+    "MRR@10": 81.06,
+    "R@1": 74.8,
+    "R@5": 89.09,
+    "R@10": 92.22,
+    "n": 1246
+   },
+   "by_act": {
+    "BNS": 81.21,
+    "BNSS": 88.38,
+    "IEA": 77.47
+   },
+   "by_question_type": {
+    "condition": 78.85,
+    "definition": 51.61,
+    "exception": 81.66,
+    "procedure": 88.21,
+    "punishment": 92.74,
+    "scope": 79.33
+   }
+  }
+ },
+ "NUMBERS-ONLY": {
+  "T5": {
+   "all": {
+    "MRR@10": 6.19,
+    "R@1": 4.99,
+    "R@5": 7.83,
+    "R@10": 8.8,
+    "n": 2364
+   },
+   "by_act": {
+    "BNS": 1.73,
+    "BNSS": 12.96,
+    "IEA": 2.43
+   },
+   "by_question_type": {
+    "condition": 9.14,
+    "definition": 0.0,
+    "exception": 1.81,
+    "procedure": 10.42,
+    "punishment": 1.8,
+    "scope": 1.72
+   }
+  },
+  "T6": {
+   "all": {
+    "MRR@10": 2.21,
+    "R@1": 1.44,
+    "R@5": 3.45,
+    "R@10": 3.61,
+    "n": 1246
+   },
+   "by_act": {
+    "BNS": 0.7,
+    "BNSS": 7.33,
+    "IEA": 1.73
+   },
+   "by_question_type": {
+    "condition": 2.82,
+    "definition": 1.72,
+    "exception": 0.78,
+    "procedure": 7.81,
+    "punishment": 0.47,
+    "scope": 0.81
+   }
+  },
+  "T7": {
+   "all": {
+    "MRR@10": 2.44,
+    "R@1": 1.77,
+    "R@5": 3.13,
+    "R@10": 4.09,
+    "n": 1246
+   },
+   "by_act": {
+    "BNS": 1.08,
+    "BNSS": 7.72,
+    "IEA": 1.69
+   },
+   "by_question_type": {
+    "condition": 2.95,
+    "definition": 1.72,
+    "exception": 0.0,
+    "procedure": 8.74,
+    "punishment": 0.39,
+    "scope": 1.57
+   }
+  }
+ },
+ "NLLB+BM25": {
+  "T6": {
+   "all": {
+    "MRR@10": 24.63,
+    "R@1": 18.86,
+    "R@5": 32.1,
+    "R@10": 38.76,
+    "n": 1246
+   },
+   "by_act": {
+    "BNS": 15.25,
+    "BNSS": 46.98,
+    "IEA": 26.03
+   },
+   "by_question_type": {
+    "condition": 28.9,
+    "definition": 10.52,
+    "exception": 23.1,
+    "procedure": 41.71,
+    "punishment": 20.37,
+    "scope": 16.83
+   }
+  }
+ },
+ "LaBSE-256": {
+  "doc_truncation_pct": {
+   "en": 25.5,
+   "hi": 33.1
+  },
+  "T5": {
+   "all": {
+    "MRR@10": 37.74,
+    "R@1": 29.19,
+    "R@5": 49.11,
+    "R@10": 58.29,
+    "n": 2364
+   },
+   "by_act": {
+    "BNS": 34.53,
+    "BNSS": 40.2,
+    "IEA": 39.79
+   },
+   "by_question_type": {
+    "condition": 43.44,
+    "definition": 29.68,
+    "exception": 23.46,
+    "procedure": 33.1,
+    "punishment": 38.67,
+    "scope": 34.02
+   }
+  },
+  "T6": {
+   "all": {
+    "MRR@10": 25.06,
+    "R@1": 18.22,
+    "R@5": 34.11,
+    "R@10": 43.18,
+    "n": 1246
+   },
+   "by_act": {
+    "BNS": 18.5,
+    "BNSS": 36.91,
+    "IEA": 27.79
+   },
+   "by_question_type": {
+    "condition": 27.69,
+    "definition": 20.12,
+    "exception": 22.16,
+    "procedure": 39.5,
+    "punishment": 28.15,
+    "scope": 14.06
+   }
+  },
+  "T7": {
+   "all": {
+    "MRR@10": 49.58,
+    "R@1": 41.33,
+    "R@5": 60.27,
+    "R@10": 67.82,
+    "n": 1246
+   },
+   "by_act": {
+    "BNS": 53.35,
+    "BNSS": 54.65,
+    "IEA": 42.49
+   },
+   "by_question_type": {
+    "condition": 47.35,
+    "definition": 34.94,
+    "exception": 36.16,
+    "procedure": 62.35,
+    "punishment": 68.54,
+    "scope": 41.23
+   }
+  }
+ },
+ "LaBSE-512": {
+  "doc_truncation_pct": {
+   "en": 7.8,
+   "hi": 11.3
+  },
+  "T5": {
+   "all": {
+    "MRR@10": 35.96,
+    "R@1": 27.79,
+    "R@5": 46.83,
+    "R@10": 55.67,
+    "n": 2364
+   },
+   "by_act": {
+    "BNS": 33.89,
+    "BNSS": 36.49,
+    "IEA": 39.39
+   },
+   "by_question_type": {
+    "condition": 40.5,
+    "definition": 28.45,
+    "exception": 22.28,
+    "procedure": 30.62,
+    "punishment": 38.47,
+    "scope": 33.71
+   }
+  },
+  "T6": {
+   "all": {
+    "MRR@10": 24.21,
+    "R@1": 17.74,
+    "R@5": 32.74,
+    "R@10": 41.41,
+    "n": 1246
+   },
+   "by_act": {
+    "BNS": 17.86,
+    "BNSS": 33.93,
+    "IEA": 27.66
+   },
+   "by_question_type": {
+    "condition": 26.49,
+    "definition": 15.22,
+    "exception": 23.7,
+    "procedure": 38.73,
+    "punishment": 27.64,
+    "scope": 13.64
+   }
+  },
+  "T7": {
+   "all": {
+    "MRR@10": 47.45,
+    "R@1": 39.33,
+    "R@5": 58.03,
+    "R@10": 65.49,
+    "n": 1246
+   },
+   "by_act": {
+    "BNS": 49.51,
+    "BNSS": 53.45,
+    "IEA": 42.05
+   },
+   "by_question_type": {
+    "condition": 45.52,
+    "definition": 34.47,
+    "exception": 35.72,
+    "procedure": 60.59,
+    "punishment": 63.7,
+    "scope": 39.62
+   }
+  }
+ },
+ "mE5-large": {
+  "doc_truncation_pct": {
+   "en": 8.8,
+   "hi": 11.8
+  },
+  "T5": {
+   "all": {
+    "MRR@10": 72.91,
+    "R@1": 64.42,
+    "R@5": 83.88,
+    "R@10": 88.83,
+    "n": 2364
+   },
+   "by_act": {
+    "BNS": 84.6,
+    "BNSS": 64.29,
+    "IEA": 64.74
+   },
+   "by_question_type": {
+    "condition": 71.65,
+    "definition": 67.8,
+    "exception": 46.81,
+    "procedure": 57.07,
+    "punishment": 86.01,
+    "scope": 82.85
+   }
+  },
+  "T6": {
+   "all": {
+    "MRR@10": 44.39,
+    "R@1": 35.39,
+    "R@5": 55.86,
+    "R@10": 63.96,
+    "n": 1246
+   },
+   "by_act": {
+    "BNS": 51.74,
+    "BNSS": 51.12,
+    "IEA": 32.03
+   },
+   "by_question_type": {
+    "condition": 39.59,
+    "definition": 33.55,
+    "exception": 19.41,
+    "procedure": 58.87,
+    "punishment": 66.21,
+    "scope": 40.78
+   }
+  },
+  "T7": {
+   "all": {
+    "MRR@10": 75.43,
+    "R@1": 69.5,
+    "R@5": 83.23,
+    "R@10": 86.6,
+    "n": 1246
+   },
+   "by_act": {
+    "BNS": 93.08,
+    "BNSS": 69.22,
+    "IEA": 56.17
+   },
+   "by_question_type": {
+    "condition": 69.57,
+    "definition": 82.39,
+    "exception": 39.19,
+    "procedure": 75.8,
+    "punishment": 96.22,
+    "scope": 79.9
+   }
+  }
+ },
+ "BGE-M3": {
+  "doc_truncation_pct": {
+   "en": 2.1,
+   "hi": 3.2
+  },
+  "T5": {
+   "all": {
+    "MRR@10": 73.97,
+    "R@1": 65.52,
+    "R@5": 85.24,
+    "R@10": 89.38,
+    "n": 2364
+   },
+   "by_act": {
+    "BNS": 86.6,
+    "BNSS": 67.06,
+    "IEA": 60.36
+   },
+   "by_question_type": {
+    "condition": 72.01,
+    "definition": 76.9,
+    "exception": 42.61,
+    "procedure": 58.63,
+    "punishment": 88.67,
+    "scope": 84.15
+   }
+  },
+  "T6": {
+   "all": {
+    "MRR@10": 48.76,
+    "R@1": 38.68,
+    "R@5": 62.44,
+    "R@10": 68.7,
+    "n": 1246
+   },
+   "by_act": {
+    "BNS": 57.9,
+    "BNSS": 55.55,
+    "IEA": 34.13
+   },
+   "by_question_type": {
+    "condition": 42.91,
+    "definition": 39.93,
+    "exception": 26.81,
+    "procedure": 64.23,
+    "punishment": 68.6,
+    "scope": 46.91
+   }
+  },
+  "T7": {
+   "all": {
+    "MRR@10": 76.2,
+    "R@1": 70.55,
+    "R@5": 83.47,
+    "R@10": 86.84,
+    "n": 1246
+   },
+   "by_act": {
+    "BNS": 95.19,
+    "BNSS": 70.69,
+    "IEA": 54.91
+   },
+   "by_question_type": {
+    "condition": 68.55,
+    "definition": 83.53,
+    "exception": 41.0,
+    "procedure": 78.44,
+    "punishment": 96.96,
+    "scope": 82.89
+   }
+  }
+ },
+ "mBERT": {
+  "doc_truncation_pct": {
+   "en": 8.1,
+   "hi": 21.1
+  },
+  "T5": {
+   "all": {
+    "MRR@10": 19.97,
+    "R@1": 15.36,
+    "R@5": 25.8,
+    "R@10": 32.23,
+    "n": 2364
+   },
+   "by_act": {
+    "BNS": 16.59,
+    "BNSS": 21.61,
+    "IEA": 24.0
+   },
+   "by_question_type": {
+    "condition": 23.98,
+    "definition": 9.84,
+    "exception": 17.31,
+    "procedure": 15.76,
+    "punishment": 24.54,
+    "scope": 16.15
+   }
+  },
+  "T6": {
+   "all": {
+    "MRR@10": 2.18,
+    "R@1": 0.96,
+    "R@5": 3.77,
+    "R@10": 5.3,
+    "n": 1246
+   },
+   "by_act": {
+    "BNS": 0.43,
+    "BNSS": 4.04,
+    "IEA": 3.53
+   },
+   "by_question_type": {
+    "condition": 2.39,
+    "definition": 2.35,
+    "exception": 4.54,
+    "procedure": 5.04,
+    "punishment": 0.31,
+    "scope": 1.38
+   }
+  },
+  "T7": {
+   "all": {
+    "MRR@10": 15.04,
+    "R@1": 12.04,
+    "R@5": 19.18,
+    "R@10": 23.03,
+    "n": 1246
+   },
+   "by_act": {
+    "BNS": 11.05,
+    "BNSS": 20.81,
+    "IEA": 17.37
+   },
+   "by_question_type": {
+    "condition": 16.36,
+    "definition": 4.01,
+    "exception": 15.49,
+    "procedure": 22.91,
+    "punishment": 16.59,
+    "scope": 10.49
+   }
+  }
+ },
+ "MuRIL": {
+  "doc_truncation_pct": {
+   "en": 7.6,
+   "hi": 9.1
+  },
+  "T5": {
+   "all": {
+    "MRR@10": 15.89,
+    "R@1": 12.48,
+    "R@5": 20.35,
+    "R@10": 24.75,
+    "n": 2364
+   },
+   "by_act": {
+    "BNS": 8.03,
+    "BNSS": 21.54,
+    "IEA": 21.65
+   },
+   "by_question_type": {
+    "condition": 22.75,
+    "definition": 11.54,
+    "exception": 9.4,
+    "procedure": 15.49,
+    "punishment": 11.47,
+    "scope": 8.71
+   }
+  },
+  "T6": {
+   "all": {
+    "MRR@10": 4.34,
+    "R@1": 2.25,
+    "R@5": 6.98,
+    "R@10": 10.59,
+    "n": 1246
+   },
+   "by_act": {
+    "BNS": 1.21,
+    "BNSS": 8.05,
+    "IEA": 6.55
+   },
+   "by_question_type": {
+    "condition": 5.48,
+    "definition": 0.88,
+    "exception": 5.69,
+    "procedure": 9.19,
+    "punishment": 1.7,
+    "scope": 2.73
+   }
+  },
+  "T7": {
+   "all": {
+    "MRR@10": 21.6,
+    "R@1": 17.17,
+    "R@5": 27.29,
+    "R@10": 33.23,
+    "n": 1246
+   },
+   "by_act": {
+    "BNS": 19.66,
+    "BNSS": 27.24,
+    "IEA": 21.4
+   },
+   "by_question_type": {
+    "condition": 20.74,
+    "definition": 8.46,
+    "exception": 18.93,
+    "procedure": 27.93,
+    "punishment": 33.22,
+    "scope": 15.24
+   }
+  }
+ }
+}

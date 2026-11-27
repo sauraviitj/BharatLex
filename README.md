@@ -119,5 +119,6 @@ To be updated
 Update the entry with the page numbers and URL once the proceedings are published.
 
 ## Contact
-
+Saurav Chowdhury, Guwahati, Assam, India . sauravchowdhury16.sc@gmail.com
+or
 Ramanux Labs, Guwahati, Assam, India · ramanuxlabs@gmail.com

@@ -4,6 +4,7 @@
 
 BharatLex is a parallel Hindi–English corpus and retrieval benchmark built from the three Bharatiya Sanhitas (2023): the Bharatiya Nyaya Sanhita (BNS), the Bharatiya Nagarik Suraksha Sanhita (BNSS) and the Bharatiya Sakshya Adhiniyam (BSA, stored as `IEA` in the files).
 
+[![BharatLex Explorer](docs/demo.gif)](https://ramanuxlabs.github.io/bharatlex/index.html)
 - Paper: *BharatLex: A Bilingual Hindi–English Retrieval Benchmark for the Bharatiya Sanhitas 2023* (ICON 2026)
 - Interactive explorer: https://ramanuxlabs.github.io/bharatlex/
 - Data license: CC BY 4.0 (see `LICENSE-DATA.md`) · Code license: MIT (see `LICENSE`)

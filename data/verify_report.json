@@ -1,0 +1,468 @@
+{
+ "results": [
+  [
+   "PASS",
+   "BNS: valid JSON",
+   ""
+  ],
+  [
+   "PASS",
+   "BNS: section count",
+   "358 (expected 358)"
+  ],
+  [
+   "PASS",
+   "BNS: section numbers unique",
+   ""
+  ],
+  [
+   "PASS",
+   "BNS: subsections / aligned",
+   "759 / 748 (expected 759 / 748)"
+  ],
+  [
+   "PASS",
+   "BNS: all sections aligned=True",
+   ""
+  ],
+  [
+   "PASS",
+   "BNS: no empty / NOT FOUND text",
+   "[]"
+  ],
+  [
+   "PASS",
+   "BNS: hindi_words matches text",
+   "0 mismatches"
+  ],
+  [
+   "PASS",
+   "BNS: no NUL characters",
+   "0"
+  ],
+  [
+   "PASS",
+   "BNS: no replacement characters",
+   ""
+  ],
+  [
+   "PASS",
+   "BNS: words starting with a vowel sign",
+   "0.01% (clean text ~0.0%)"
+  ],
+  [
+   "PASS",
+   "BNS: ि (i-matra) per 1k chars",
+   "57.5 (clean BNSS/IEA ≈ 60)"
+  ],
+  [
+   "WARN",
+   "BNS: र् (reph) per 1k chars",
+   "8.5 (clean ≈ 6)"
+  ],
+  [
+   "PASS",
+   "BNS: known-bad spellings",
+   "none"
+  ],
+  [
+   "PASS",
+   "BNS: stray Latin tokens in Hindi",
+   "0 []"
+  ],
+  [
+   "PASS",
+   "BNS: space before a vowel sign / anusvara",
+   "0"
+  ],
+  [
+   "PASS",
+   "BNS: Hindi text starts with its own section number",
+   "0 mismatches []"
+  ],
+  [
+   "PASS",
+   "BNS: Hindi/English length ratio outliers",
+   "0 sections (median ratio 1.30): []"
+  ],
+  [
+   "PASS",
+   "BNS: English page header (e.g. 'NO. 45 OF 2023')",
+   "0 sections []"
+  ],
+  [
+   "PASS",
+   "BNS: English footnote marker (e.g. '20 of 1958.')",
+   "0 sections []"
+  ],
+  [
+   "PASS",
+   "BNS: English chapter title inside text",
+   "0 sections []"
+  ],
+  [
+   "WARN",
+   "BNS: Hindi chapter title inside text (अध्याय N)",
+   "2 sections [2, 13]"
+  ],
+  [
+   "WARN",
+   "BNS: sections with very few ि (<30 per 1k)",
+   "1 [40]"
+  ],
+  [
+   "PASS",
+   "BNSS: valid JSON",
+   ""
+  ],
+  [
+   "PASS",
+   "BNSS: section count",
+   "531 (expected 531)"
+  ],
+  [
+   "PASS",
+   "BNSS: section numbers unique",
+   ""
+  ],
+  [
+   "PASS",
+   "BNSS: subsections / aligned",
+   "1544 / 1333 (expected 1544 / 1333)"
+  ],
+  [
+   "PASS",
+   "BNSS: all sections aligned=True",
+   ""
+  ],
+  [
+   "PASS",
+   "BNSS: no empty / NOT FOUND text",
+   "[]"
+  ],
+  [
+   "PASS",
+   "BNSS: hindi_words matches text",
+   "0 mismatches"
+  ],
+  [
+   "PASS",
+   "BNSS: no NUL characters",
+   "0"
+  ],
+  [
+   "PASS",
+   "BNSS: no replacement characters",
+   ""
+  ],
+  [
+   "PASS",
+   "BNSS: words starting with a vowel sign",
+   "0.00% (clean text ~0.0%)"
+  ],
+  [
+   "PASS",
+   "BNSS: ि (i-matra) per 1k chars",
+   "60.7 (clean BNSS/IEA ≈ 60)"
+  ],
+  [
+   "PASS",
+   "BNSS: र् (reph) per 1k chars",
+   "6.0 (clean ≈ 6)"
+  ],
+  [
+   "PASS",
+   "BNSS: known-bad spellings",
+   "none"
+  ],
+  [
+   "PASS",
+   "BNSS: stray Latin tokens in Hindi",
+   "0 []"
+  ],
+  [
+   "PASS",
+   "BNSS: space before a vowel sign / anusvara",
+   "0"
+  ],
+  [
+   "PASS",
+   "BNSS: Hindi text starts with its own section number",
+   "0 mismatches []"
+  ],
+  [
+   "PASS",
+   "BNSS: Hindi/English length ratio outliers",
+   "1 sections (median ratio 1.10): [359]"
+  ],
+  [
+   "PASS",
+   "BNSS: English page header (e.g. 'NO. 45 OF 2023')",
+   "0 sections []"
+  ],
+  [
+   "PASS",
+   "BNSS: English footnote marker (e.g. '20 of 1958.')",
+   "0 sections []"
+  ],
+  [
+   "PASS",
+   "BNSS: English chapter title inside text",
+   "0 sections []"
+  ],
+  [
+   "WARN",
+   "BNSS: Hindi chapter title inside text (अध्याय N)",
+   "22 sections [1, 55, 86, 125, 129, 175, 187, 217, 222, 246]"
+  ],
+  [
+   "WARN",
+   "BNSS: sections with very few ि (<30 per 1k)",
+   "8 [68, 72, 93, 102, 237, 433, 454, 476]"
+  ],
+  [
+   "PASS",
+   "IEA: valid JSON",
+   ""
+  ],
+  [
+   "PASS",
+   "IEA: section count",
+   "170 (expected 170)"
+  ],
+  [
+   "PASS",
+   "IEA: section numbers unique",
+   ""
+  ],
+  [
+   "PASS",
+   "IEA: subsections / aligned",
+   "283 / 283 (expected 283 / 283)"
+  ],
+  [
+   "PASS",
+   "IEA: all sections aligned=True",
+   ""
+  ],
+  [
+   "PASS",
+   "IEA: no empty / NOT FOUND text",
+   "[]"
+  ],
+  [
+   "PASS",
+   "IEA: hindi_words matches text",
+   "0 mismatches"
+  ],
+  [
+   "PASS",
+   "IEA: no NUL characters",
+   "0"
+  ],
+  [
+   "PASS",
+   "IEA: no replacement characters",
+   ""
+  ],
+  [
+   "PASS",
+   "IEA: words starting with a vowel sign",
+   "0.00% (clean text ~0.0%)"
+  ],
+  [
+   "PASS",
+   "IEA: ि (i-matra) per 1k chars",
+   "60.6 (clean BNSS/IEA ≈ 60)"
+  ],
+  [
+   "PASS",
+   "IEA: र् (reph) per 1k chars",
+   "6.0 (clean ≈ 6)"
+  ],
+  [
+   "PASS",
+   "IEA: known-bad spellings",
+   "none"
+  ],
+  [
+   "PASS",
+   "IEA: stray Latin tokens in Hindi",
+   "0 []"
+  ],
+  [
+   "PASS",
+   "IEA: space before a vowel sign / anusvara",
+   "0"
+  ],
+  [
+   "PASS",
+   "IEA: Hindi/English length ratio outliers",
+   "0 sections (median ratio 1.16): []"
+  ],
+  [
+   "PASS",
+   "IEA: English page header (e.g. 'NO. 45 OF 2023')",
+   "0 sections []"
+  ],
+  [
+   "PASS",
+   "IEA: English footnote marker (e.g. '20 of 1958.')",
+   "0 sections []"
+  ],
+  [
+   "PASS",
+   "IEA: English chapter title inside text",
+   "0 sections []"
+  ],
+  [
+   "PASS",
+   "IEA: Hindi chapter title inside text (अध्याय N)",
+   "0 sections []"
+  ],
+  [
+   "WARN",
+   "IEA: sections with very few ि (<30 per 1k)",
+   "2 [166, 167]"
+  ],
+  [
+   "WARN",
+   "BNS: tokens not seen in clean BNSS/IEA",
+   "4.3% (many are real BNS-only words; baseline before repair ≈ 30%)"
+  ],
+  [
+   "WARN",
+   "BNS: 1–2 character fragments (broken words)",
+   "118 tokens, top [('भय', 41), ('ृ', 8), ('भर', 8), ('कू', 5), ('वग', 4), ('वल', 4)]"
+  ]
+ ],
+ "report": {
+  "BNS": {
+   "words": 76339,
+   "leading_matra_pct": 0.01,
+   "i_matra_per_1k": 57.5,
+   "reph_per_1k": 8.5,
+   "hi_en_word_ratio_median": 1.3,
+   "length_ratio_outliers": [],
+   "text_leaks": {
+    "English page header (e.g. 'NO. 45 OF 2023')": [],
+    "English footnote marker (e.g. '20 of 1958.')": [],
+    "English chapter title inside text": [],
+    "Hindi chapter title inside text (अध्याय N)": [
+     2,
+     13
+    ]
+   },
+   "low_i_matra_sections": [
+    40
+   ]
+  },
+  "BNSS": {
+   "words": 105354,
+   "leading_matra_pct": 0.003,
+   "i_matra_per_1k": 60.7,
+   "reph_per_1k": 6.0,
+   "hi_en_word_ratio_median": 1.1,
+   "length_ratio_outliers": [
+    359
+   ],
+   "text_leaks": {
+    "English page header (e.g. 'NO. 45 OF 2023')": [],
+    "English footnote marker (e.g. '20 of 1958.')": [],
+    "English chapter title inside text": [],
+    "Hindi chapter title inside text (अध्याय N)": [
+     1,
+     55,
+     86,
+     125,
+     129,
+     175,
+     187,
+     217,
+     222,
+     246,
+     306,
+     308,
+     353,
+     362,
+     363,
+     382,
+     390,
+     428,
+     432,
+     434,
+     480,
+     507
+    ]
+   },
+   "low_i_matra_sections": [
+    68,
+    72,
+    93,
+    102,
+    237,
+    433,
+    454,
+    476
+   ]
+  },
+  "IEA": {
+   "words": 28283,
+   "leading_matra_pct": 0.0,
+   "i_matra_per_1k": 60.6,
+   "reph_per_1k": 6.0,
+   "hi_en_word_ratio_median": 1.16,
+   "length_ratio_outliers": [],
+   "text_leaks": {
+    "English page header (e.g. 'NO. 45 OF 2023')": [],
+    "English footnote marker (e.g. '20 of 1958.')": [],
+    "English chapter title inside text": [],
+    "Hindi chapter title inside text (अध्याय N)": []
+   },
+   "low_i_matra_sections": [
+    166,
+    167
+   ]
+  },
+  "BNS_unknown_token_pct": 4.34,
+  "BNS_fragment_tokens": {
+   "ें": 1,
+   "नर": 1,
+   "ं": 2,
+   "वग": 4,
+   "ृ": 8,
+   "वल": 4,
+   "फल": 1,
+   "भय": 41,
+   "कं": 1,
+   "छत": 1,
+   "पड़": 3,
+   "खा": 1,
+   "पत": 4,
+   "गभ": 1,
+   "बढ़": 1,
+   "भक": 1,
+   "बम": 1,
+   "कह": 2,
+   "रथ": 2,
+   "टब": 1,
+   "तु": 1,
+   "भर": 8,
+   "पा": 2,
+   "कृ": 1,
+   "ती": 4,
+   "आस": 2,
+   "पथ": 2,
+   "मद": 1,
+   "कु": 1,
+   "ऑफ": 2,
+   "रच": 1,
+   "नौ": 2,
+   "टन": 2,
+   "अ": 1,
+   "षत": 1,
+   "इ": 1,
+   "कू": 5
+  }
+ }
+}
